@@ -1,0 +1,8 @@
+{
+  "name": "Pedro y Ernesto: Control Final",
+  "description": "A dynamic, sporty Spanish learning app focusing on core grammar concepts: Por/Para, Weather, and confusing verbs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
